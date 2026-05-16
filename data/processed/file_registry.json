@@ -1,0 +1,17 @@
+[
+    {
+        "file_path": "/home/hituhk/Desktop/ai-project/AI_001/CyberSec-RAG/data/raw/Penetration Testing - A hands-on introduction to Hacking.pdf",
+        "content_hash": "64befbe6fb57ee7b5a69bbdfb0255a2c067638e776cede99c3a43bcb9059e6da",
+        "chunks": 1475
+    },
+    {
+        "file_path": "/home/hituhk/Desktop/ai-project/AI_001/CyberSec-RAG/data/raw/blackhatpython.pdf",
+        "content_hash": "c8db1b912033378a3c04cbce66ca55f3b5be3ecb39a74666c1293ff0ad387bd0",
+        "chunks": 505
+    },
+    {
+        "file_path": "/home/hituhk/Desktop/ai-project/AI_001/CyberSec-RAG/data/raw/practicalmalwareanalysis.pdf",
+        "content_hash": "af042692d497798b9b77239b660892184ef0297e9f502b13f74cc33db74bf59e",
+        "chunks": 2635
+    }
+]
